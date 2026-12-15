@@ -1,131 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Leviron</title>
-
-    <link rel="icon" type="image/png" href="Assets/PageIcon.png">
-
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Discord Embed -->
-    <meta property="og:title" content="Leviron">
-    <meta property="og:description" content="Leviron's Bio">
-    <meta property="og:image" content="leviron.xyz/Profile.png">
-    <meta property="og:type" content="website">
+<meta charset="utf-8">
+<title>Leviron</title>
+<link rel="icon" href="assets/Profile.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css?v=8">
 </head>
-
 <body>
-<div class="background"></div>
+<main class="screen">
 
-<header>
+ <!-- profile -->
+ <section class="profile">
+  <div class="avatar">
+   <img src="assets/Profile.jpg" alt="Profile picture">
+  </div>
+  <div class="info">
+   <h1 class="name" id="username">@leviron</h1>
+   <p class="bio">im leviron and i like to spend most of my time doing useless stuff cause im cool and allt</p>
+   <nav class="socials" id="socials"></nav>
+  </div>
+  <p class="timezone" id="timezone" tabindex="0"></p>
+ </section>
 
-    <div class="logo">
-        Leviron
-    </div>
+ <!-- portfolio (cards are built from js/portfolio-data.js) -->
+ <section class="portfolio">
+  <h2>Portfolio</h2>
+  <div class="tabs" role="tablist">
+   <button class="tab active" role="tab" data-tab="discord" aria-selected="true">Discord</button>
+   <button class="tab" role="tab" data-tab="roblox" aria-selected="false">Roblox</button>
+  </div>
+  <div class="panel" id="panel-discord"></div>
+  <div class="panel" id="panel-roblox" hidden></div>
+ </section>
 
-    <nav>
-
-        <a href="#about">About Me</a>
-
-        <a href="#socials">Socials</a>
-
-        <a href="#portfolio">Portfolio</a>
-
-    </nav>
-
-</header>
-
-
-<!-- ================= ABOUT ================= -->
-
-<section id="about" class="section">
-
-    <div class="card about-card">
-
-        <div class="profile-side">
-
-            <img src="Assets/Profile.png" class="profile-image">
-
-        </div>
-
-        <div class="about-text">
-
-            <h1 class="glow-title">
-                Leviron
-            </h1>
-
-            <p>
-
-                Hello, I'm Leviron. Im a curious person who likes to invest my time in the most useless stuff because im cool and allat
-           </p>
-
-        </div>
-
-    </div>
-
-    <div class="tz-badge" id="tzBadge" tabindex="0" role="button" aria-label="Show current local time">
-        <span id="tzLabel">🕒 UTC+8</span>
-    </div>
-
-</section>
-
-
-
-<!-- ================= SOCIALS ================= -->
-
-<section id="socials" class="section">
-
-    <h2>Socials</h2>
-
-    <div class="social-container">
-
-        <!-- Copy this to add another social -->
-
-        <a href="https://discord.com/users/1181851467758440529" target="_blank" rel="noopener noreferrer" class="social">
-            <img src="Assets/discord.png" alt="Discord">
-        </a>
-
-        <a href="https://www.roblox.com/users/1883088136/profile" target="_blank" rel="noopener noreferrer" class="social">
-            <img src="Assets/roblox.png" alt="Discord">
-        </a>
-
-        </a>
-
-        <a href="https://pinterest.com/itzl3vir0n" target="_blank" rel="noopener noreferrer" class="social">
-            <img src="Assets/pinterest.png" alt="Discord">
-        </a>
-    </div>
-
-</section>
-
-
-
-
-<!-- ================= PORTFOLIO ================= -->
-
-<section id="portfolio" class="section">
-<h2>Portfolio</h2>
-<div id="portfolio-grid" class="portfolio-grid"></div>
-<div style="text-align:center;margin:2rem">
-<button id="loadMore">Load More</button>
-</div>
-</section>
-
-<footer>
-
-    © 2026 Leviron
-
-</footer>
-
-<script src="script.js"></script>
-
+</main>
+<script src="js/socials-data.js?v=8"></script>
+<script src="js/portfolio-data.js?v=8"></script>
+<script src="js/discord.js?v=8"></script>
+<script src="js/roblox.js?v=8"></script>
+<script src="js/main.js?v=8"></script>
 </body>
 </html>
