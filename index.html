@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Leviron</title>
+<link rel="icon" href="assets/Profile.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+<main class="screen">
+
+ <!-- profile -->
+ <section class="profile">
+  <div class="avatar">
+   <img src="assets/Profile.jpg" alt="Profile picture">
+  </div>
+  <div class="info">
+   <h1 class="name" id="username">@leviron</h1>
+   <p class="bio">im leviron and i like to spend most of my time doing useless stuff cause im cool and allt</p>
+   <nav class="socials" id="socials"></nav>
+  </div>
+  <p class="timezone" id="timezone" tabindex="0"></p>
+ </section>
+
+ <!-- portfolio (cards are built from js/portfolio-data.js) -->
+ <section class="portfolio">
+  <h2>Portfolio</h2>
+  <div class="tabs" role="tablist">
+   <button class="tab active" role="tab" data-tab="discord" aria-selected="true">Discord</button>
+   <button class="tab" role="tab" data-tab="roblox" aria-selected="false">Roblox</button>
+  </div>
+  <div class="panel" id="panel-discord"></div>
+  <div class="panel" id="panel-roblox" hidden></div>
+ </section>
+
+</main>
+<script src="js/socials-data.js?v=8"></script>
+<script src="js/portfolio-data.js?v=8"></script>
+<script src="js/discord.js?v=8"></script>
+<script src="js/roblox.js?v=8"></script>
+<script src="js/main.js?v=8"></script>
+</body>
+</html>
